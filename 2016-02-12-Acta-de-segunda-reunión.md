@@ -6,6 +6,10 @@
 * Naucé López González
 * Jorge Riopedre Vega
 
-# Contenido de la reuníon 
+# Acuerdos tomados
 
-// por rellenar 
+## Reparto principal de las partes de la aplicación 
+
+* Ignacio Fernández Álvarez  -> Generación de contraseñas y cartas personales.
+* Naucé López González       -> Lectura excel.
+* Jorge Riopedre Vega        -> Control y log de errores.
