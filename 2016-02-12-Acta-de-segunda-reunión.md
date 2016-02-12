@@ -8,7 +8,7 @@
 
 # Acuerdos tomados
 
-## Reparto principal de las partes de la aplicación 
+### Reparto principal de las partes de la aplicación 
 
 * Ignacio Fernández Álvarez  -> Generación de contraseñas y cartas personales.
 * Naucé López González       -> Lectura excel.
