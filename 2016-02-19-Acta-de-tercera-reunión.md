@@ -1,9 +1,9 @@
 # Reunión 3
 
 ## Participantes
-*Ignacio Fernández Álvarez
-*Naucé López González
-*Jorge Riopedre Vega
+* Ignacio Fernández Álvarez
+* Naucé López González
+* Jorge Riopedre Vega
 
 ### Acuerdos alcanzados
 
